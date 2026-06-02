@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Dinosaurios | Enciclopedia Mesozoica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-fossil"></div>
+        <p class="loader-text">Cargando el Mesozoico...</p>
+    </div>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1729372463377-ac1adee5090c?w=1600&q=80" alt="Fósil de dinosaurio" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-eyebrow">Era Mesozoica · 252 – 66 Millones de Años</div>
+            <h1 class="hero-title">
+                <span class="title-line">MUNDO</span>
+                <span class="title-line accent">DINOSAURIOS</span>
+            </h1>
+            <p class="hero-subtitle">Una enciclopedia completa sobre las criaturas más fascinantes que jamás dominaron la Tierra</p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="number">165M</span>
+                    <span class="label">Años de dominio</span>
+                </div>
+                <div class="divider"></div>
+                <div class="hero-stat">
+                    <span class="number">700+</span>
+                    <span class="label">Especies descubiertas</span>
+                </div>
+                <div class="divider"></div>
+                <div class="hero-stat">
+                    <span class="number">3</span>
+                    <span class="label">Períodos geológicos</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Explorar</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+    <i class="fas fa-bone"></i>
+    <span>DinoEnciclopedia</span>
+</div>
+            <div class="nav-links">
+                <button class="nav-link active" data-section="carnivoros">Carnívoros</button>
+                <button class="nav-link" data-section="herbivoros">Herbívoros</button>
+                <button class="nav-link" data-section="voladores">Pterosaurios</button>
+                <button class="nav-link" data-section="acuaticos">Marinos</button>
+                <button class="nav-link" data-section="comparativa">Comparativa</button>
+                <button class="nav-link nav-link--quiz" data-section="quiz">Quiz</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <!-- ===== CARNÍVOROS ===== -->
+        <section id="carnivoros" class="section">
+            <div class="section-header">
+                <div class="section-tag">Orden Theropoda</div>
+                <h2 class="section-title">Dinosaurios Carnívoros</h2>
+                <p class="section-subtitle">Los depredadores más temibles de la prehistoria, amos de la cadena alimenticia mesozoica</p>
+            </div>
+            <div class="dino-grid">
+
+                <!-- T-Rex -->
+                <div class="dino-card" data-dino="trex">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1K9M49KgUlZAHzWkIg3_xwItTzTzBNaxV" alt="Tyrannosaurus Rex" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--red">Superdepredador</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Cretácico Tardío</div>
+                        <h3>Tyrannosaurus Rex</h3>
+                        <p class="scientific-name">Tyrannosaurus rex</p>
+                        <p>El rey de los dinosaurios. Mordida de 6 toneladas de fuerza, la más poderosa de cualquier animal terrestre.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 12 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 8 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> Norteamérica</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Velociraptor -->
+                <div class="dino-card" data-dino="velociraptor">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1qTR0tdR1PJ64Wq3gvhehXZWuVnLMGysa" alt="Velociraptor fósil" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--red">Cazador en manada</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Cretácico Tardío</div>
+                        <h3>Velociraptor</h3>
+                        <p class="scientific-name">Velociraptor mongoliensis</p>
+                        <p>Ágil e inteligente. Tenía plumas y cazaba en grupo con garras en forma de hoz.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 1.8 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 15 kg</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> Asia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spinosaurus -->
+                <div class="dino-card" data-dino="spinosaurus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/12FblK-_sdNMnYGLQZu0WL1rWoIOFZU9C" alt="Spinosaurus reconstrucción" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1569100814842-1a8a22ea14f0?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--red">Más grande que T-Rex</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Cretácico</div>
+                        <h3>Spinosaurus</h3>
+                        <p class="scientific-name">Spinosaurus aegyptiacus</p>
+                        <p>El carnívoro más grande conocido. Vela dorsal de 2 m y hábitos semiacuáticos.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 15 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 10 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> África</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Allosaurus -->
+                <div class="dino-card" data-dino="allosaurus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1tXUf0GAHHoMMuXoC2HrLkrfEiCYeMo7Y" alt="Allosaurus esqueleto" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1601370552761-2a1e6d8697bf?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--amber">Jurásico</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Jurásico Tardío</div>
+                        <h3>Allosaurus</h3>
+                        <p class="scientific-name">Allosaurus fragilis</p>
+                        <p>Depredador principal del Jurásico con mandíbulas flexibles capaces de abrirse extraordinariamente.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 8.5 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 2.3 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> N. América</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carnotaurus -->
+                <div class="dino-card" data-dino="carnotaurus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/15jppr1wQV044Hqa7dFQZfG3dCtg9u3fO" alt="Carnotaurus reconstrucción" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1519222970733-f546218fa6d7?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--red">Cuernos</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Cretácico Tardío</div>
+                        <h3>Carnotaurus</h3>
+                        <p class="scientific-name">Carnotaurus sastrei</p>
+                        <p>Dos cuernos sobre los ojos. Uno de los carnívoros más veloces, alcanzando 50 km/h.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 8 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 2 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> Argentina</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dilophosaurus -->
+                <div class="dino-card" data-dino="dilophosaurus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1LA6bGfrM4fJHU3hSwRTRw1afrJXQxkZz" alt="Dilophosaurus exposición museo" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1607703703520-bb638e84caf2?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--amber">Cresta doble</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Jurásico Temprano</div>
+                        <h3>Dilophosaurus</h3>
+                        <p class="scientific-name">Dilophosaurus wetherilli</p>
+                        <p>Dos crestas paralelas en la cabeza para exhibición. Uno de los primeros grandes carnívoros.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 7 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 400 kg</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> N. América</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HERBÍVOROS ===== -->
+        <section id="herbivoros" class="section">
+            <div class="section-header">
+                <div class="section-tag">Orden Ornithischia / Sauropoda</div>
+                <h2 class="section-title">Dinosaurios Herbívoros</h2>
+                <p class="section-subtitle">Los colosos pacíficos que moldearon los ecosistemas mesozoicos con su sola presencia</p>
+            </div>
+            <div class="dino-grid">
+
+                <!-- Triceratops -->
+                <div class="dino-card" data-dino="triceratops">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1D1_124oZTJFxh240TCiww49sNUA-TaJJ" alt="Triceratops cráneo fósil" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1564935856270-71ca3f74c3ef?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--green">Tres cuernos</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Cretácico Tardío</div>
+                        <h3>Triceratops</h3>
+                        <p class="scientific-name">Triceratops horridus</p>
+                        <p>Tres cuernos de hasta 1 metro. La gran gola ósea servía para defensa y exhibición.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 9 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 12 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> N. América</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brachiosaurus -->
+                <div class="dino-card" data-dino="brachiosaurus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1tYjfVqxkoHvhMzXfjTkah2qGmY6t8x28" alt="Brachiosaurus esqueleto" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--green">Cuello altísimo</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Jurásico Tardío</div>
+                        <h3>Brachiosaurus</h3>
+                        <p class="scientific-name">Brachiosaurus altithorax</p>
+                        <p>Alcanzaba hojas a 13 metros. Patas delanteras más largas que las traseras.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 26 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 56 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> N. América</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stegosaurus -->
+                <div class="dino-card" data-dino="stegosaurus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1bcJBkS0YcX0-z6GzcgWFNs4LGHPlCh2f" alt="Stegosaurus placas dorsales" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--green">Placas dorsales</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Jurásico Tardío</div>
+                        <h3>Stegosaurus</h3>
+                        <p class="scientific-name">Stegosaurus stenops</p>
+                        <p>Cerebro de 80 gramos para 5 toneladas de cuerpo. Las placas podían cambiar de color.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 9 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 5 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> N. América</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ankylosaurus -->
+                <div class="dino-card" data-dino="ankylosaurus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1YS09mVBCTb7qT0b1-5io-xhdOKRaDR_B" alt="Ankylosaurus armadura" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1534759926966-a88be6a04b79?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--green">Armadura total</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Cretácico Tardío</div>
+                        <h3>Ankylosaurus</h3>
+                        <p class="scientific-name">Ankylosaurus magniventris</p>
+                        <p>Hasta los párpados blindados. Su mazo caudal podía romper los huesos de cualquier depredador.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 8 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 6 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> N. América</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Diplodocus -->
+                <div class="dino-card" data-dino="diplodocus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/16YDBd5gEgKjO4R7bKROKNyVrSu3StIRx" alt="Diplodocus museo" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1519222970733-f546218fa6d7?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--green">El más largo</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Jurásico Tardío</div>
+                        <h3>Diplodocus</h3>
+                        <p class="scientific-name">Diplodocus carnegii</p>
+                        <p>Uno de los dinosaurios más largos. Cola en látigo que rompía la barrera del sonido.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 33 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 15 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> N. América</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Parasaurolophus -->
+                <div class="dino-card" data-dino="parasaurolophus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1y_weohBFYyFpvFCDhfednVog355t1j9u" alt="Parasaurolophus cresta" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1607703703520-bb638e84caf2?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--green">Cresta resonante</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Cretácico Tardío</div>
+                        <h3>Parasaurolophus</h3>
+                        <p class="scientific-name">Parasaurolophus walkeri</p>
+                        <p>Cresta hueca de 1.8 m que funcionaba como cámara de resonancia para comunicarse.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 10 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 3.5 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> N. América</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PTEROSAURIOS ===== -->
+        <section id="voladores" class="section">
+            <div class="section-header">
+                <div class="section-tag">Orden Pterosauria</div>
+                <h2 class="section-title">Reptiles Voladores</h2>
+                <p class="section-subtitle">Los señores de los cielos mesozoicos, los mayores animales voladores de toda la historia de la Tierra</p>
+            </div>
+            <div class="dino-grid dino-grid--wide">
+
+                <div class="dino-card" data-dino="pteranodon">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/11URSf9izfly41GyCfC8WLW-xC-Iz833G" alt="Pteranodon fósil" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1580556934332-70b28a9e5e8e?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--blue">Cresta grande</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Cretácico Tardío</div>
+                        <h3>Pteranodon</h3>
+                        <p class="scientific-name">Pteranodon longiceps</p>
+                        <p>Envergadura de hasta 7 metros. Sin dientes, pescaba sobrevolando el océano con su largo pico.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-arrows-left-right"></i> 7 m enverg.</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 25 kg</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> N. América</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dino-card" data-dino="quetzalcoatlus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1ASbvwV8EKd2sFEq6LrSfHlERpJLuGAGh" alt="Quetzalcoatlus exposición" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1601370552761-2a1e6d8697bf?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--blue">El más grande</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Cretácico Tardío</div>
+                        <h3>Quetzalcoatlus</h3>
+                        <p class="scientific-name">Quetzalcoatlus northropi</p>
+                        <p>El animal volador más grande de todos los tiempos. Tan alto como una jirafa al posarse.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-arrows-left-right"></i> 12 m enverg.</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 250 kg</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> N. América</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MARINOS ===== -->
+        <section id="acuaticos" class="section">
+            <div class="section-header">
+                <div class="section-tag">Reptiles Marinos Mesozoicos</div>
+                <h2 class="section-title">Gigantes de los Océanos</h2>
+                <p class="section-subtitle">Los reptiles que conquistaron los mares prehistóricos, aterrorizando cualquier forma de vida acuática</p>
+            </div>
+            <div class="dino-grid dino-grid--wide">
+
+                <div class="dino-card" data-dino="mosasaurus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1VrU78FNoYIe37xUwogcMN_CtEKk5gmPl" alt="Mosasaurus océano" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1597150520833-12b060e6acf3?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--blue">Terror marino</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Cretácico Tardío</div>
+                        <h3>Mosasaurus</h3>
+                        <p class="scientific-name">Mosasaurus hoffmannii</p>
+                        <p>Reptil marino gigante emparentado con los lagartos. Terror absoluto de los océanos cretácicos.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 17 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 15 t</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> Océano global</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dino-card" data-dino="plesiosaurus">
+                    <div class="dino-card-image">
+                        <!-- 🔴 REEMPLAZAR CON TU ID 🔴 -->
+                        <img src="https://lh3.googleusercontent.com/d/1PjKrgHKT7WjVIbbIEKiWnEQWKivB2tJ7" alt="Plesiosaurus cuello largo" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=80'">
+                        <div class="dino-card-overlay"></div>
+                        <span class="dino-badge badge--blue">Cuello largo</span>
+                        <div class="dino-hover-label">Ver más</div>
+                    </div>
+                    <div class="dino-info">
+                        <div class="dino-period">Jurásico Temprano</div>
+                        <h3>Plesiosaurus</h3>
+                        <p class="scientific-name">Plesiosaurus dolichodeirus</p>
+                        <p>Cuello de 40 vértebras con cuatro aletas. Inspiró leyendas de monstruos marinos en todo el mundo.</p>
+                        <div class="dino-stats">
+                            <span class="stat"><i class="fas fa-ruler-horizontal"></i> 3.5 m</span>
+                            <span class="stat"><i class="fas fa-weight-hanging"></i> 450 kg</span>
+                            <span class="stat"><i class="fas fa-map-marker-alt"></i> Europa</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TABLA COMPARATIVA ===== -->
+        <section id="comparativa" class="section">
+            <div class="section-header">
+                <div class="section-tag">Análisis Paleontológico</div>
+                <h2 class="section-title">Tabla Comparativa</h2>
+                <p class="section-subtitle">Dimensiones, dieta y distribución geográfica de las especies más representativas</p>
+            </div>
+            <div class="table-container">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Dinosaurio</th>
+                            <th>Dieta</th>
+                            <th>Longitud</th>
+                            <th>Peso</th>
+                            <th>Período</th>
+                            <th>Región</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="row-carnivore"><td><strong>Tyrannosaurus Rex</strong></td>
+                            <td><span class="diet-tag diet-carnivore">Carnívoro</span></td>
+                            <td>12 m</td>
+                            <td>8 t</td>
+                            <td>Cretácico</td>
+                            <td>Norteamérica</td>
+                        </tr>
+                        <tr class="row-carnivore"><td><strong>Spinosaurus</strong></td>
+                            <td><span class="diet-tag diet-carnivore">Carnívoro</span></td>
+                            <td>15 m</td>
+                            <td>10 t</td>
+                            <td>Cretácico</td>
+                            <td>África</td>
+                        </tr>
+                        <tr class="row-carnivore"><td><strong>Velociraptor</strong></td>
+                            <td><span class="diet-tag diet-carnivore">Carnívoro</span></td>
+                            <td>1.8 m</td>
+                            <td>15 kg</td>
+                            <td>Cretácico</td>
+                            <td>Asia</td>
+                        </tr>
+                        <tr class="row-herbivore"><td><strong>Brachiosaurus</strong></td>
+                            <td><span class="diet-tag diet-herbivore">Herbívoro</span></td>
+                            <td>26 m</td>
+                            <td>56 t</td>
+                            <td>Jurásico</td>
+                            <td>Norteamérica</td>
+                        </tr>
+                        <tr class="row-herbivore"><td><strong>Triceratops</strong></td>
+                            <td><span class="diet-tag diet-herbivore">Herbívoro</span></td>
+                            <td>9 m</td>
+                            <td>12 t</td>
+                            <td>Cretácico</td>
+                            <td>Norteamérica</td>
+                        </tr>
+                        <tr class="row-herbivore"><td><strong>Stegosaurus</strong></td>
+                            <td><span class="diet-tag diet-herbivore">Herbívoro</span></td>
+                            <td>9 m</td>
+                            <td>5 t</td>
+                            <td>Jurásico</td>
+                            <td>Norteamérica</td>
+                        </tr>
+                        <tr class="row-herbivore"><td><strong>Diplodocus</strong></td>
+                            <td><span class="diet-tag diet-herbivore">Herbívoro</span></td>
+                            <td>33 m</td>
+                            <td>15 t</td>
+                            <td>Jurásico</td>
+                            <td>Norteamérica</td>
+                        </tr>
+                        <tr class="row-herbivore"><td><strong>Ankylosaurus</strong></td>
+                            <td><span class="diet-tag diet-herbivore">Herbívoro</span></td>
+                            <td>8 m</td>
+                            <td>6 t</td>
+                            <td>Cretácico</td>
+                            <td>Norteamérica</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== QUIZ ===== -->
+        <section id="quiz" class="section">
+            <div class="section-header">
+                <div class="section-tag">Evaluación de conocimientos</div>
+                <h2 class="section-title">Quiz de Dinosaurios</h2>
+                <p class="section-subtitle">¿Cuánto sabes sobre los señores del Mesozoico?</p>
+            </div>
+            <div class="quiz-wrapper">
+                <div class="quiz-img-panel">
+                    <img src="https://images.unsplash.com/photo-1564935856270-71ca3f74c3ef?w=800&q=80" alt="Fósil de dinosaurio" id="quizPanelImg">
+                    <div class="quiz-img-overlay"></div>
+                    <div class="quiz-score-display">
+                        <span id="scoreDisplay">0</span>
+                        <small>puntos</small>
+                    </div>
+                </div>
+                <div class="quiz">
+                    <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="progressFill"></div></div>
+                    <p class="question" id="questionText"></p>
+                    <div class="options" id="optionsContainer"></div>
+                    <p class="result" id="resultText"></p>
+                    <div class="quiz-footer">
+                        <span class="quiz-counter">Pregunta <span id="currentQ">1</span> / <span id="totalQ">8</span></span>
+                        <button class="btn" id="nextBtn" style="display:none;">Siguiente <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="dinoModal">
+        <div class="modal-content">
+            <div class="modal-img-header" id="modalImgHeader">
+                <img id="modalImg" src="" alt="">
+                <div class="modal-img-overlay"></div>
+                <div class="modal-img-text">
+                    <h3 id="modalTitle"></h3>
+                    <p id="modalScientific" class="modal-scientific"></p>
+                </div>
+                <button class="close-btn" id="closeModal"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="https://images.unsplash.com/photo-1564935856270-71ca3f74c3ef?w=60&h=60&q=80&fit=crop" alt="Fósil">
+                <div>
+                    <strong>DinoEnciclopedia</strong>
+                    <p>Página educativa interactiva sobre la Era Mesozoica</p>
+                </div>
+            </div>
+            <div class="footer-credits">
+                <p>Fuentes: Museo de Historia Natural · National Geographic · Smithsonian Institution</p>
+                <p class="footer-copy">&copy; 2025 Enciclopedia de Dinosaurios</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
